@@ -1,0 +1,9 @@
+[project]
+title = "My Research — Literature Alignment"
+output_dir = ".refgraph"
+min_coverage_threshold = 3
+
+[sources]
+# bibtex, lockfile, and notes_dir are auto-inherited from refman.toml
+matrix = "research/02-literature-matrix.md"
+alignment = "research/03-problem-alignment.md"

@@ -1,0 +1,35 @@
+# Raw collected PDFs (managed locally and via refman; never commit copyrighted PDFs)
+references/*.pdf
+!references/.gitkeep
+
+# refman local private configuration (may contain email or cloud mirror path)
+.refman.local.toml
+
+# refgraph generated build output
+.refgraph/
+
+# LaTeX build artifacts (keep references.bib and source .tex tracked)
+document/*.aux
+document/*.bbl
+document/*.bcf
+document/*.blg
+document/*.fdb_latexmk
+document/*.fls
+document/*.lof
+document/*.log
+document/*.lot
+document/*.out
+document/*.pdf
+document/*.run.xml
+document/*.synctex.gz
+document/*.toc
+document/contents/**/*.aux
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*~
+.vscode/
+.idea/

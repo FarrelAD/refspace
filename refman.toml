@@ -1,0 +1,9 @@
+[project]
+references_dir = "references"
+lockfile = "references.lock.json"
+filename_template = "{citekey}.pdf"
+
+[sources]
+bibtex = ["document/references.bib"]
+catalog = "research/01-search-protocol.md"
+notes_dir = "research/notes"

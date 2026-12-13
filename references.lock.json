@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-13T19:32:41+07:00",
+  "entries": [
+    {
+      "citekey": "smith2024example",
+      "scope": "verified",
+      "tier": "core",
+      "title": "Managing Literature Alignment in Student Research: An Example Study",
+      "year": 2024,
+      "doi": null,
+      "filename": "smith2024example.pdf",
+      "sha256": null,
+      "size_bytes": null,
+      "sources": {
+        "direct_url": null,
+        "oa_url": null,
+        "landing_url": null
+      }
+    }
+  ]
+}
