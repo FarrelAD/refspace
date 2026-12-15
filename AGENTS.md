@@ -1,6 +1,6 @@
 # AGENTS.md — Research & Writing Guidelines
 
-This repository is an evidence-driven research and thesis workspace powered by [`refman`](https://github.com/LostDocument/refman) and [`refgraph`](https://github.com/LostDocument/refgraph). All AI agents assisting in this workspace MUST follow these rules strictly.
+This repository is an evidence-driven research and thesis workspace powered by [`refman`](https://github.com/reftools/refman) and [`refgraph`](https://github.com/reftools/refgraph). All AI agents assisting in this workspace MUST follow these rules strictly.
 
 ---
 
