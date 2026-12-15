@@ -2,11 +2,11 @@
 
 <img src="assets/refspace-emblem.png" alt="Refspace emblem: a minimal isometric research workspace uniting papers and graph nodes" width="240">
 
-[![Template](https://img.shields.io/badge/GitHub-Template-1E60B8?logo=github)](https://github.com/FarrelAD/refspace)
+[![Template](https://img.shields.io/badge/GitHub-Template-1E60B8?logo=github)](https://github.com/LostDocument/refspace)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-[![Companion](https://img.shields.io/badge/Companion-refman%20%2B%20refgraph-FACC3B?labelColor=0B1F3A)](https://github.com/FarrelAD/refman)
+[![Companion](https://img.shields.io/badge/Companion-refman%20%2B%20refgraph-FACC3B?labelColor=0B1F3A)](https://github.com/LostDocument/refman)
 
-> **An evidence-driven research & thesis workspace template** — pre-wired for [`refman`](https://github.com/FarrelAD/refman) and [`refgraph`](https://github.com/FarrelAD/refgraph).
+> **An evidence-driven research & thesis workspace template** — pre-wired for [`refman`](https://github.com/LostDocument/refman) and [`refgraph`](https://github.com/LostDocument/refgraph).
 
 `refspace` gives students and researchers a minimal, repeatable structure that connects raw academic PDFs, reading notes, synthesis matrices, problem alignment (*Gap → RQ → RO*), and LaTeX writing in one lightweight Git repository.
 
@@ -46,8 +46,8 @@ cd <your-research-repo>
 
 ### 2. Install `refman` and `refgraph` (optional, recommended)
 
-- [`refman`](https://github.com/FarrelAD/refman#installation) — standalone binary or `uv tool install git+https://github.com/FarrelAD/refman`
-- [`refgraph`](https://github.com/FarrelAD/refgraph#installation) — standalone binary or `uv tool install git+https://github.com/FarrelAD/refgraph`
+- [`refman`](https://github.com/LostDocument/refman#installation) — standalone binary or `uv tool install git+https://github.com/LostDocument/refman`
+- [`refgraph`](https://github.com/LostDocument/refgraph#installation) — standalone binary or `uv tool install git+https://github.com/LostDocument/refgraph`
 
 ### 3. Verify the starter workspace
 
@@ -116,14 +116,14 @@ mirror = "C:/Path/To/Your/Synced-Cloud-Folder/Research-PDFs"
 # mirror = "gdrive:Research-PDFs"
 ```
 
-See the [`refman` docs](https://github.com/FarrelAD/refman#optional-private-mirror-paywalled--non-doi-pdfs) for `refman push` and `refman install`.
+See the [`refman` docs](https://github.com/LostDocument/refman#optional-private-mirror-paywalled--non-doi-pdfs) for `refman push` and `refman install`.
 
 ---
 
 ## Companion Tools
 
-- **[`refman`](https://github.com/FarrelAD/refman)** — reproducible reference PDF manager (`lock`, `install`, `status`, optional private mirror).
-- **[`refgraph`](https://github.com/FarrelAD/refgraph)** — interactive offline alignment graph (*benang merah*), paper similarity network, and orphan-reference dashboard.
+- **[`refman`](https://github.com/LostDocument/refman)** — reproducible reference PDF manager (`lock`, `install`, `status`, optional private mirror).
+- **[`refgraph`](https://github.com/LostDocument/refgraph)** — interactive offline alignment graph (*benang merah*), paper similarity network, and orphan-reference dashboard.
 
 ---
 
